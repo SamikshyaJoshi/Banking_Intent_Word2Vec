@@ -30,3 +30,6 @@ Banking_Intent_Word2Vec/
 ├── scaler.pkl                            # Saved StandardScaler
 ├── label_encoder.pkl                     # Saved LabelEncoder (77 classes)
 └── intent_model.keras                    # Trained Keras classification model
+
+## Live Demo
+- **Streamlit App:** [Live Demo](YOUR_LIVE_APP_URL)
