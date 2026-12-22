@@ -33,3 +33,7 @@ Banking_Intent_Word2Vec/
 
 ## Live Demo
 - **Streamlit App:** [Live Demo](YOUR_LIVE_APP_URL)
+
+## Live Demo
+
+https://YOUR_STREAMLIT_URL.streamlit.app
