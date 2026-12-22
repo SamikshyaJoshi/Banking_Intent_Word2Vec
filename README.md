@@ -30,7 +30,44 @@ Banking_Intent_Word2Vec/
 ├── scaler.pkl                            # Saved StandardScaler
 ├── label_encoder.pkl                     # Saved LabelEncoder (77 classes)
 └── intent_model.keras                    # Trained Keras classification model
-'''
+```
+
+## How to Run Locally
+
+1. **Clone the repository**
+   ```bash
+   git clone [https://github.com/SamikshyaJoshi/Banking_Intent_Word2Vec.git](https://github.com/SamikshyaJoshi/Banking_Intent_Word2Vec.git)
+   cd Banking_Intent_Word2Vec
+   ```
+
+2. **Create and activate a virtual environment**
+   ```powershell
+   python -m venv myenv
+   .\myenv\Scripts\activate
+   ```
+
+3. **Install dependencies**
+   ```powershell
+   pip install -r requirements.txt
+   ```
+
+4. **(Optional) Retrain the model and regenerate artifacts**
+   ```powershell
+   python train_model.py
+   ```
+
+5. **Launch the Streamlit app**
+   ```powershell
+   streamlit run app.py
+   ```
+
+## Example Usage
+- **Input Query:** `"I still have not received my new card, I ordered it over a week ago."`
+- **Predicted Intent:** `card_arrival` (with confidence score and top 3 predictions)
+
 ## Live Demo
 
-https://your-actual-app-name.streamlit.app
+https://your-real-streamlit-url.streamlit.app
+
+## Author
+- **Samiksha Joshi** — [GitHub](https://github.com/SamikshyaJoshi)
