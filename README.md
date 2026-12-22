@@ -67,7 +67,7 @@ Banking_Intent_Word2Vec/
 
 ## Live Demo
 
-https://your-real-streamlit-url.streamlit.app
+https://bankingintentword2vec-pr4bvzb4xw5dccoscytrjy.streamlit.app/
 
 ## Author
 - **Samiksha Joshi** — [GitHub](https://github.com/SamikshyaJoshi)
